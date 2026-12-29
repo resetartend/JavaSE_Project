@@ -18,7 +18,14 @@ public class AccountTest {
 		System.out.println("계좌번호 = " + account.getAcctID());
 		System.out.println("잔액 = " + account.getBalance());
 		
+		Account account2 = new Account("A2100", "220-22-3077", 10000);
+		System.out.println("고객정보 = " + account2.getCustID());
+		System.out.println("계좌번호 = " + account2.getAcctID());
+		System.out.println("잔액 = " + account2.getBalance());
 		
-
+		// toString method 호출하기
+		// workshop.account.entity.Account@2a139a55 결과가 출력되면
+		// 부모 클래스 Object의 toString() 메서드가 호출된 것임
+		System.out.println(account2);
 	}
 }
