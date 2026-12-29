@@ -13,12 +13,19 @@ public class Account {
 		System.out.println(this.getClass().getName() + "기본생성자 호출됨");
 	}
 	
+	// 생성자 중복정의, (overloaded constructor)	
+	public Account(String custID, String acctID, int balance) {
+		this.custID = custID;
+		this.acctID = acctID;
+		this.balance = balance;
+	}
+	
 	// getter method 선언
 	public String getCustID() {
 		return custID;
 	}
-	// setter method 선언	
 	
+	// setter method 선언	
 	public void setCustID(String custID) {
 		this.custID = custID;
 	}
