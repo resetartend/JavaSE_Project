@@ -8,6 +8,37 @@ public class Account {
 	// 잔액
 	private int balance;
 	
-	// getter, setter method 선언
-	getcustID
+	// getter method 선언
+	public String getCustID() {
+		return custID;
+	}
+	// setter method 선언	
+	
+	public void setCustID(String custID) {
+		this.custID = custID;
+	}
+	
+	public String getAcctID() {
+		return acctID;
+	}
+	
+	public void setAcctID(String acctID) {
+		this.acctID = acctID;
+	}
+	
+	public int getBalance() {
+		return balance;
+	}
+	
+	// 입금
+	public void deposit(int amount) {
+		//this.balance = this.balance + amount;
+		this.balance += amount;
+	}
+	
+	// 출금
+	public void withdraw(int amount) {
+		//this.balance = this.balance - amount;
+		this.balance -= amount;
+	}
 }
