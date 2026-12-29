@@ -10,7 +10,7 @@ public class Account extends Object{
 	
 	//default 생성자(constructor)
 	public Account() {
-		System.out.println(this.getClass().getName() + "기본생성자 호출됨");
+		System.out.println(this.getClass().getName() + " 기본생성자 호출됨");
 	}
 	
 	// 생성자 중복정의, (overloaded constructor)	
@@ -53,8 +53,17 @@ public class Account extends Object{
 		//this.balance = this.balance - amount;
 		this.balance -= amount;
 	}
+	
 	// 부모 클래스 Object가 상속해 준 toString() 메서드를 재정의(overriding) 하기 
 	
-
+	// override 주석되어있고, toStrings() 로 작성 시 런타임 때 오류 탐지됨
+	// override 주석 안되어있고, toStrings()로 작성 시 컴파일 때 오류 탐지됨
+	@Override
+	public String toString() {
+		return "Account [custID=" + custID + ","
+				+ "acctID=" + acctID + ","
+						+ "balance=" + balance + "]";
+	}
+	
 }
 
