@@ -40,6 +40,13 @@ public class PersonEntity {
 
 	public void setSsn(String ssn) {
 		this.ssn = ssn;
+		// 0001011234567
+		char genderVal = ssn.charAt(6);
+		if(genderVal == '1' || genderVal == '3')
+			setGender('남');
+		else // 2, 4
+			setGender('여');
+			
 	}
 
 	public String getAddress() {
