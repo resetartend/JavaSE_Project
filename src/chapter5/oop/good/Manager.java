@@ -10,9 +10,10 @@ public class Manager extends Employee {
     
     public Manager (String name, double salary, String department) {
     	this(name, salary);
-    	this.departnment = department;
+    	this.department = department;
     }
     
+    @Override
     public void manageSalary(double rate) {
         salary = salary + salary * (rate / 100);
         salary += 20; // 20만원을 추가로 받는다.
