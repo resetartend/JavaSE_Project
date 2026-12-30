@@ -17,6 +17,6 @@ public class MereClerk {
     }
     
     public void manageSalary(double rate) {
-        salary = salary+ salary*(rate/100);
+        salary = salary + salary * (rate / 100);
     }
 }

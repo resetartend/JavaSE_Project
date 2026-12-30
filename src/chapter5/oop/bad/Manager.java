@@ -18,7 +18,7 @@ public class Manager {
     }
     
     public void manageSalary(double rate) {
-        salary = salary+ salary*(rate/100);
+        salary = salary + salary * (rate / 100);
         salary += 20; // 20만원을 추가로 받는다.
     }
 }
