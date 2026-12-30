@@ -15,7 +15,6 @@ public class ManageBook {
 		pub1.getPrice();
 		pub1.getPublishingDate();
 		pub1.getTitle();
-		
 		//Magazine method
 		pub1.getPublishingPeriod();
 		
@@ -46,6 +45,14 @@ public class ManageBook {
 			System.out.println(publication);
 		}
 		
+		Publication pub3 = pubs[2];
+		System.out.println("=== 가격 변경 전 ===");
+		System.out.println(pub3.getTitle() + " " + pub3.getPrice());
+		
+		modifyPrice(pub3);
+		
+		System.out.println("=== 가격 변경 후 ===");
+		System.out.println(pub3.getTitle() + " " + pub3.getPrice());
 	}
 	
 	//Publication pub = new Magazine();
@@ -54,7 +61,22 @@ public class ManageBook {
 	
 	//pub는 다형적 아규먼트 (polymorphic argument) - Good
 	public static void modifyPrice(Publication pub) {
+		double rate = 0.0;
 		
+		//Magazine이면 40%, Novel이면 20%, ReferenceBook 이면 10%
+		if(pub instanceof Magazine) {
+			rate = 0.6;
+		}
+		
+		if(pub instanceof Novel) {
+			rate = 0.8;
+		}
+		
+		if(pub instanceof ReferenceBook) {
+			rate = 0.9;
+		}
+		
+		pub.setPrice((int)(pub.getPrice() * rate));
 	}
 	
 	/*
